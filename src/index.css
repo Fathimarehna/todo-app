@@ -1,0 +1,97 @@
+body{
+  background-color: black;
+  justify-content: center;
+}
+
+.todolist
+{
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  text-align: center;
+  margin-top: 100px;
+  align-items: center;
+}
+h1{
+
+  font-size: 4rem;
+    color: white;
+}
+button
+{
+  font-size: 2rem;
+  font-weight: bold;
+  padding: 10px;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.addbutton
+{
+  background-color: hsl(124, 91%, 26%);
+}
+.addbutton:hover{
+  background-color: hsl(124, 44%, 60%);
+
+}
+.delete
+{
+  background-color: lch(52.97% 99.27 38.38);
+}
+.delete:hover{
+  background-color: hsl(0, 80%, 27%);
+
+}
+.movebtn
+{
+  background-color: lch(19.54% 75.5 302.29);
+}
+.movebtn:hover{
+  background-color: hsl(206, 66%, 44%);
+
+}
+input
+{
+  font-size: 2rem;
+  padding: 10px;
+  border: 2px solid;
+  border-radius: 5px;
+  color: black;
+   
+}
+ol{
+  padding: 0;
+  align-items: center;
+}
+li
+{
+  font-size: 2rem;
+  font-weight: bold;
+  padding: 15px;
+  background-color: rgb(202, 214, 224);
+  margin-bottom: 10px;
+  border: 5px solid;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  width: 800px;
+  
+}
+.text{
+  flex: 1;
+  
+}
+.delete,.movebtn
+{
+  padding:10px ;
+  font-size: 1.5rem;
+  margin-left: 10px;
+
+
+}
+
+.todolist ol {
+  list-style: none;       /* removes numbering if you want */
+  padding: 0;
+  margin: 20px auto;      /* auto centers horizontally */
+  max-width: 800px;       /* keeps it from stretching too wide */
+}
